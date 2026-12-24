@@ -1,0 +1,32 @@
+{
+  "name": "blender-lab-mcp-for-codex",
+  "version": "0.1.0",
+  "description": "A Codex Desktop plugin for the official Blender Lab MCP Server.",
+  "author": {
+    "name": "Local contributors"
+  },
+  "homepage": "https://www.blender.org/lab/mcp-server/",
+  "repository": "https://github.com/",
+  "license": "MIT",
+  "keywords": [
+    "blender",
+    "mcp",
+    "3d",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Blender Lab MCP for Codex",
+    "shortDescription": "Use official Blender Lab MCP in Codex",
+    "longDescription": "Connect Codex Desktop to a local Blender session through the official Blender Lab MCP add-on and server. This is a client-side Codex plugin, not a Blender add-on.",
+    "developerName": "Community",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Inspect Blender scenes",
+      "Edit Blender scenes"
+    ],
+    "logo": "./assets/blender_icon.png",
+    "composerIcon": "./assets/blender_icon.png"
+  }
+}

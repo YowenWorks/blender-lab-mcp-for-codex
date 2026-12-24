@@ -1,0 +1,20 @@
+{
+  "name": "blender-lab-mcp-for-codex",
+  "interface": {
+    "displayName": "Blender Lab MCP for Codex"
+  },
+  "plugins": [
+    {
+      "name": "blender-lab-mcp-for-codex",
+      "source": {
+        "source": "local",
+        "path": "./plugins/blender-lab-mcp-for-codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
